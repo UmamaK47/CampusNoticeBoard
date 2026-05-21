@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Sans:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple-50:  #F5F0FF;
+  --purple-100: #EAE0FF;
+  --purple-200: #D4C0FF;
+  --purple-400: #A87EF5;
+  --purple-500: #8B5CF6;
+  --purple-600: #7C3AED;
+  --purple-800: #4C1D95;
+
+  --pink-100: #FFE4F0;
+  --pink-500: #EC4899;
+
+  --teal-100: #CCFBF1;
+  --teal-500: #14B8A6;
+
+  --amber-100: #FEF3C7;
+  --amber-500: #F59E0B;
+
+  --red-100:  #FFE4E6;
+  --red-500:  #EF4444;
+
+  --gray-50:  #FAFAFA;
+  --gray-100: #F4F4F5;
+  --gray-400: #A1A1AA;
+  --gray-600: #52525B;
+  --gray-800: #27272A;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --shadow-sm: 0 1px 3px rgba(124,92,246,0.08), 0 1px 2px rgba(124,92,246,0.05);
+  --shadow-md: 0 4px 16px rgba(124,92,246,0.12), 0 2px 6px rgba(124,92,246,0.07);
+  --shadow-lg: 0 8px 32px rgba(124,92,246,0.16), 0 4px 12px rgba(124,92,246,0.09);
+
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--purple-50);
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(196,168,255,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(168,126,245,0.12) 0%, transparent 60%);
+  min-height: 100vh;
+  color: var(--gray-800);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  transition: all 0.18s ease;
+}
+
+input, textarea, select {
+  font-family: var(--font-body);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.85); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
